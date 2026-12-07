@@ -4,8 +4,18 @@
     "config:best-practices"
   ],
   "prConcurrentLimit": 4,
-  "minimumReleaseAge": "3 days",
+  "minimumReleaseAge": "7 days",
   "postUpdateOptions": [
     "gomodTidy"
+  ],
+  "packageRules": [
+    {
+      "matchPackageNames": [
+        "github.com/hashicorp/**",
+        "hashicorp/terraform",
+        "hashicorp/setup-terraform"
+      ],
+      "enabled": false
+    }
   ]
 }
